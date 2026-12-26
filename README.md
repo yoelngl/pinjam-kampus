@@ -2,6 +2,8 @@
 
 Aplikasi peminjaman alat kampus untuk tugas Komputasi Awan dan Terdistribusi (CAK3EAB3), kelas IF-48-PJJ-03.
 
+Aplikasi: https://pinjamkampus-if48pjj.vercel.app, API: https://pinjam-kampus-api.vercel.app/api/health
+
 - `frontend/`: React, TypeScript, Vite
 - `backend/`: FastAPI. Data disimpan sebagai dict di memori dan diisi dari `data/seed.json`, jadi perubahan hilang saat server dimulai ulang.
 - `deploy/`: konfigurasi nginx dan systemd untuk EC2
