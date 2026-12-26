@@ -1,0 +1,18 @@
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    server_name _;
+
+    root /var/www/pinjam-kampus;
+    index index.html;
+
+    # semua rute React diarahkan ke index.html
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # nama file di assets memakai hash, aman disimpan lama di browser
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+}

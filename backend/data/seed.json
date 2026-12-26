@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nama": "Admin Lab",
+      "nim": "100000001",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "nama": "Yoel Gabriel Nainggolan",
+      "nim": "103042400060",
+      "role": "mahasiswa"
+    },
+    {
+      "id": 3,
+      "nama": "Cevin Pratama Sundora",
+      "nim": "103042680001",
+      "role": "mahasiswa"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "nama": "Proyektor Epson EB-X500",
+      "kategori": "Presentasi",
+      "lokasi": "Lab Multimedia",
+      "stok": 4
+    },
+    {
+      "id": 2,
+      "nama": "Kamera Canon EOS M50",
+      "kategori": "Dokumentasi",
+      "lokasi": "Lab Multimedia",
+      "stok": 2
+    },
+    {
+      "id": 3,
+      "nama": "Arduino Uno R3",
+      "kategori": "Elektronika",
+      "lokasi": "Lab IoT",
+      "stok": 15
+    },
+    {
+      "id": 4,
+      "nama": "Raspberry Pi 4",
+      "kategori": "Elektronika",
+      "lokasi": "Lab IoT",
+      "stok": 6
+    },
+    {
+      "id": 5,
+      "nama": "Tripod Takara",
+      "kategori": "Dokumentasi",
+      "lokasi": "Lab Multimedia",
+      "stok": 3
+    },
+    {
+      "id": 6,
+      "nama": "Kabel HDMI 5 m",
+      "kategori": "Presentasi",
+      "lokasi": "Ruang Sarpras",
+      "stok": 10
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "item_id": 4,
+      "qty": 1,
+      "keperluan": "Praktikum sistem tertanam",
+      "pinjam": "2026-12-22",
+      "kembali": "2027-01-04",
+      "status": "dipinjam"
+    },
+    {
+      "id": 2,
+      "user_id": 3,
+      "item_id": 2,
+      "qty": 1,
+      "keperluan": "Dokumentasi acara himpunan",
+      "pinjam": "2026-12-24",
+      "kembali": "2027-01-05",
+      "status": "diajukan"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "item_id": 1,
+      "qty": 1,
+      "keperluan": "Presentasi tugas kelompok",
+      "pinjam": "2026-12-14",
+      "kembali": "2026-12-16",
+      "status": "dikembalikan"
+    }
+  ]
+}

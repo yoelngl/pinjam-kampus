@@ -1,0 +1,110 @@
+:root {
+  --utama: #0f5c4a;
+  --utama-gelap: #0a4437;
+  --aksen: #f2a73b;
+  --latar: #f4f6f2;
+  --kartu: #ffffff;
+  --teks: #1b2622;
+  --redup: #5b6862;
+  --garis: #d9dfda;
+  --bahaya: #b3372b;
+  font-family: 'Public Sans Variable', sans-serif;
+  color: var(--teks);
+  background: var(--latar);
+  line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, .merek { font-family: 'Bricolage Grotesque Variable', sans-serif; line-height: 1.15; margin: 0; }
+h1 { font-size: 2rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+small { color: var(--redup); font-size: 0.85rem; }
+a { color: var(--utama); }
+
+header { display: flex; align-items: center; gap: 1.5rem; padding: 0.75rem max(1.25rem, calc((100vw - 68rem) / 2 + 1.25rem)); background: var(--utama); color: #fff; }
+.merek { display: flex; align-items: center; gap: 0.5rem; color: #fff; text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.merek img { width: 2rem; border: 1px solid #ffffff55; border-radius: 8px; }
+nav { display: flex; gap: 0.25rem; flex: 1; overflow-x: auto; }
+nav a { color: #dcebe5; text-decoration: none; padding: 0.4rem 0.75rem; border-radius: 6px; }
+nav a:hover { background: var(--utama-gelap); }
+nav a.active { background: var(--utama-gelap); color: #fff; box-shadow: inset 0 -2px var(--aksen); }
+main { max-width: 68rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+
+button, .tombol { font: inherit; font-weight: 600; padding: 0.5rem 0.9rem; border: 1px solid var(--garis); border-radius: 8px; background: #fff; color: var(--teks); cursor: pointer; text-decoration: none; white-space: nowrap; }
+button:hover, .tombol:hover { border-color: var(--utama); }
+.utama { background: var(--utama); border-color: var(--utama); color: #fff; }
+.utama:hover { background: var(--utama-gelap); }
+.bahaya { color: var(--bahaya); }
+.bahaya:hover { border-color: var(--bahaya); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--aksen); outline-offset: 2px; }
+
+input, select { font: inherit; width: 100%; padding: 0.55rem 0.7rem; border: 1px solid #aeb8b1; border-radius: 8px; background: #fff; color: inherit; }
+label { display: grid; gap: 0.3rem; font-weight: 600; }
+label small { font-weight: 400; }
+form { display: grid; gap: 1rem; margin-top: 1rem; }
+.aksi { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.error { color: var(--bahaya); background: #fbecea; padding: 0.6rem 0.8rem; border-radius: 8px; margin: 0 0 1rem; }
+form .error { margin: 0; }
+.kosong, .memuat { color: var(--redup); padding: 2rem 0; }
+.memuat { text-align: center; }
+
+.judul { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.judul h1 { flex: 1; }
+.cari { max-width: 20rem; }
+.card { background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 1.25rem; }
+.kisi { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+.kisi .card { display: grid; gap: 0.4rem; align-content: start; }
+.kisi .aksi { margin-top: 0.6rem; }
+.stok b { font-size: 1.4rem; color: var(--utama); }
+.stok.habis b { color: var(--bahaya); }
+
+.ringkasan { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); margin: 0 0 2rem; background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; }
+.ringkasan div { padding: 1.1rem 1.25rem; }
+.ringkasan div + div { border-left: 1px solid var(--garis); }
+.ringkasan dt { color: var(--redup); font-size: 0.9rem; }
+.ringkasan dd { margin: 0; font: 700 2rem 'Bricolage Grotesque Variable', sans-serif; }
+.daftar { list-style: none; padding: 0; margin: 0.75rem 0 0; background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; }
+.daftar:empty { display: none; }
+.daftar li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.9rem 1.25rem; }
+.daftar li + li { border-top: 1px solid var(--garis); }
+.daftar small { display: block; }
+
+.gulir { overflow-x: auto; background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.8rem 1rem; vertical-align: middle; }
+th { font-size: 0.85rem; color: var(--redup); }
+td { border-top: 1px solid var(--garis); }
+td.aksi { display: table-cell; white-space: nowrap; }
+td.aksi button + button { margin-left: 0.5rem; }
+.badge { font-size: 0.8rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 6px; background: #e8ece9; }
+.badge.diajukan { background: #fdebcd; color: #7a4a00; }
+.badge.dipinjam { background: #d6ebe4; color: var(--utama-gelap); }
+.badge.ditolak, .badge.terlambat { background: #f8dcd8; color: #8c271d; }
+
+dialog { border: 0; border-radius: 14px; padding: 1.5rem; width: min(26rem, calc(100vw - 2rem)); color: inherit; }
+dialog::backdrop { background: #0a2b2388; }
+
+.masuk { display: grid; grid-template-columns: 1.2fr 24rem; gap: 3rem; align-items: center; min-height: 70vh; }
+.ajakan h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); margin-bottom: 1rem; }
+.ajakan p { font-size: 1.1rem; color: var(--redup); max-width: 34ch; }
+.masuk .card { padding: 1.75rem; }
+.masuk .card > p { margin-top: 1rem; }
+
+.pengantar { margin-bottom: 1.5rem; max-width: 60ch; }
+.tim { grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); }
+.avatar { display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 14px; background: var(--aksen); color: #3c2600; font: 700 1.4rem 'Bricolage Grotesque Variable', sans-serif; margin-bottom: 0.5rem; }
+.tim dl { display: grid; grid-template-columns: 7rem 1fr; gap: 0.3rem; margin: 0.5rem 0 0; }
+.tim dt { color: var(--redup); }
+.tim dd { margin: 0; }
+
+@media (max-width: 760px) {
+  header { flex-wrap: wrap; gap: 0.6rem; }
+  nav { order: 3; flex-basis: 100%; }
+  .merek { flex: 1; }
+  .masuk { grid-template-columns: 1fr; gap: 1.5rem; }
+  .ringkasan { grid-template-columns: 1fr 1fr; }
+  .ringkasan div + div { border-left: 0; }
+}

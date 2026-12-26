@@ -1,0 +1,13 @@
+[Unit]
+Description=PinjamKampus API
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/pinjam-kampus/backend
+EnvironmentFile=/etc/pinjam-kampus.env
+ExecStart=/opt/pinjam-kampus/backend/.venv/bin/uvicorn main:app --host 0.0.0.0 --port 8000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
