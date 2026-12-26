@@ -7,6 +7,7 @@ Aplikasi: https://pinjamkampus-if48pjj.vercel.app, API: https://pinjam-kampus-ap
 - `frontend/`: React, TypeScript, Vite
 - `backend/`: FastAPI. Data disimpan sebagai dict di memori dan diisi dari `data/seed.json`, jadi perubahan hilang saat server dimulai ulang.
 - `deploy/`: konfigurasi nginx dan systemd untuk EC2
+- `tugas/`: script AWS untuk tugas 11, 14, dan 15, serta rekaman load balancer (`tugas/tugas15/alb.gif`)
 
 ## Menjalankan di komputer sendiri
 
